@@ -1,7 +1,7 @@
 import {el} from './dom.js';
 import {status} from './widgets.js';
 
-export const mayWrite=role=>role==='operator'||role==='reviewer';
+export const mayWrite=role=>role==='operator'||role==='operator2'||role==='reviewer';
 export const ratio=value=>(value*100).toFixed(1)+'%';
 export const body=fields=>Object.fromEntries(fields);
 

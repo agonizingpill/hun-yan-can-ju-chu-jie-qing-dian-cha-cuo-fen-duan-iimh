@@ -7,3 +7,8 @@ export const room = {
   issues:()=>request('/custody'), assign:(code,body)=>request('/custody/'+code+'/assign',body),
   resolve:(code,body)=>request('/custody/'+code+'/resolve',body),
 };
+export const recount = {
+  board:()=>request('/recounts'),
+  claim:code=>request('/recounts/'+code+'/claim',{}),
+  reading:(code,body)=>request('/recounts/'+code+'/reading',body),
+};

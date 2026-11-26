@@ -43,3 +43,12 @@ class Inspection(Input):
     correctly_labeled_table: Code
     witnessed_tag: Code
     counted: Count
+
+
+class RecountReading(Input):
+    table_count: Count
+    return_count: Count
+    covered_ratio: Ratio
+    blur_share: Ratio
+    edge_overlap: Ratio
+    handoff_gap: Ratio

@@ -24,3 +24,10 @@ class IssueState(StrEnum):
     OPEN = 'open'
     ASSIGNED = 'assigned'
     RESOLVED = 'resolved'
+
+
+class RecountState(StrEnum):
+    QUEUED = 'queued'
+    CLAIMED = 'claimed'
+    RECORDED = 'recorded'
+    SIGNED = 'signed'
